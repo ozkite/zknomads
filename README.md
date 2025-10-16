@@ -19,40 +19,36 @@
 
 **zkNomads is the Airbnb for Web3 natives, DGens, and privacy-conscious travelers.**
 
-Book accommodations anonymously using stablecoins and zero-knowledge proofs. No surveillance, no data harvesting, no 15%+ platform fees. Just secure, private, peer-to-peer stays with crypto payments and multi-signature escrow protection.
+Book or rent accommodations using **stablecoins**, **zero-knowledge identity**, and **multi-sig escrow**—all with ultra-low fees, instant settlement, and maximum privacy.
 
-### 💡 The Vision
+### 💡 Why It Matters
 
-Traditional accommodation platforms:
-- ❌ Take 15-20% from hosts
-- ❌ Charge 10-15% guest fees
-- ❌ Collect and monetize your personal data
-- ❌ Require unnecessary identity verification
-- ❌ Control your payment flow
-- ❌ Can ban you without recourse
+Traditional platforms:
+- ❌ Charge 15–20% in fees
+- ❌ Harvest and sell your data
+- ❌ Require full KYC for basic bookings
+- ❌ Hold payments for days
 
-**zkNomads offers:**
-- ✅ **3-5% platform fees** (vs 15-20%)
-- ✅ **Zero-knowledge identity** – prove you're trustworthy without revealing who you are
-- ✅ **Crypto payments** – stablecoins for instant, global transactions
-- ✅ **Multi-sig escrow** – secure payments protected by Safe Global
-- ✅ **Anonymous bookings** – optional privacy for sensitive situations
-- ✅ **Decentralized** – no single point of control or censorship
+**zkNomads delivers:**
+- ✅ **3–5% fees** (vs 15–20%)
+- ✅ **Anonymous bookings** (optional ZK identity)
+- ✅ **Instant crypto payments** in cUSD, cEUR, USDC
+- ✅ **Escrow protection** via Safe Global
+- ✅ **No surveillance** — we never track or profile you
 
 ---
 
 ## ✨ Core Features
 
-- **🔐 ZK Identity** – Prove reputation without exposing identity
-- **💰 Stablecoin Payments** – Book with cUSD, cEUR, USDC on Celo
-- **🛡️ Safe Global Escrow** – Funds locked until check-out
-- **👻 Anonymous Bookings** – Full privacy option
-- **🏠 P2P Direct** – No intermediaries, no markups
-- **📱 Web2 & Web3 Access** – Email login or wallet connect (ThirdWeb)
-- **⚡ Instant Settlement** – Auto-release after stay
-- **🌐 Global Reach** – Accept guests from anywhere
+- **🔐 Zero-Knowledge Identity** – Prove you’re trustworthy without revealing who you are
+- **💰 Stablecoin Payments** – Pay instantly with cUSD, cEUR, or USDC on Celo
+- **🛡️ Safe Global Escrow** – Funds locked in multi-sig until check-out
+- **👻 Anonymous Mode** – Book without sharing name, email, or ID
+- **🏠 P2P Direct** – No intermediaries, no hidden markups
+- **📱 Web2 & Web3 Login** – Email or wallet (ThirdWeb)
+- **⚡ Instant Settlement** – Auto-release 24h after check-out
 - **📊 Reputation NFTs** – On-chain trust, soulbound
-- **🔍 Flexible KYC** – Choose privacy level (anonymous → verified)
+- **🔍 Flexible KYC** – Choose your privacy level (anonymous → verified)
 
 ---
 
@@ -63,63 +59,33 @@ Traditional accommodation platforms:
 - **Language**: TypeScript
 - **Styling**: TailwindCSS + Shadcn/ui
 - **Web3**: ThirdWeb SDK, Wagmi, Viem
-- **Deployment**: Vercel
+- **Hosting**: Vercel
 
 ### Backend
 - **API**: Next.js API Routes
 - **Database**: PostgreSQL (encrypted)
-- **Storage**: IPFS (property images, encrypted metadata)
+- **Storage**: IPFS (property images & metadata)
 - **Caching**: Redis
 
 ### Blockchain & Privacy
-- **Network**: Celo (Mainnet & Alfajores Testnet)
-- **Privacy Layer**: Zero-Knowledge Proofs (zk-SNARKs via Circom/snarkjs)
+- **Network**: Celo (Mainnet & Alfajores)
+- **Privacy**: ZK-SNARKs (Circom/snarkjs)
 - **Smart Contracts**: Solidity ^0.8.20
 - **Escrow**: Safe Global Smart Accounts
 - **Identity**: Self Protocol (KYC/anonymous verification)
 
 ### Key Integrations
-- **Celo**: Gas-efficient, mobile-first L2
-- **Safe Global**: Multi-sig escrow for bookings
-- **ThirdWeb**: Wallet onboarding & session management
-- **Self Protocol**: Privacy-preserving identity
-- **IPFS**: Decentralized property data
-- **Chainlink** (future): Price feeds for multi-currency support
+- **Celo** – Mobile-first, low-gas L2
+- **Safe Global** – Battle-tested escrow
+- **ThirdWeb** – Wallet onboarding
+- **Self Protocol** – Privacy-preserving identity
+- **IPFS** – Decentralized property data
 
 ---
 
 ## 🚀 Quick Start (Dev)
 
-### Prerequisites
-```bash
-Node.js >= 18.x
-npm >= 9.x (or pnpm)
-Git
-```
 
-### Installation
-```bash
-# Clone the repository
-git clone https://github.com/ozkite/zknomads.git
-cd zknomads
-
-# Install dependencies
-npm install
-
-# Set up environment
-cp .env.example .env.local
-
-# Configure .env.local with:
-# - ThirdWeb Client ID
-# - Celo RPC URL
-# - Safe Global API Key
-# - Self Protocol API Key
-# - IPFS Pinning Service
-# - Database & Redis URLs
-
-# Run dev server
-npm run dev
-```
 
 Visit [http://localhost:3000](http://localhost:3000)
 
@@ -127,11 +93,11 @@ Visit [http://localhost:3000](http://localhost:3000)
 
 ## 🎯 Target Users
 
-- **Web3 Natives**: Crypto travelers, DGens, DAO contributors
-- **Privacy Advocates**: Those avoiding surveillance capitalism
-- **Global South Hosts**: Earn stable USD/EUR income
-- **Digital Nomads**: Pay in crypto, stay anywhere
-- **Event Attendees**: ETHGlobal, hackathons, conferences
+- **Web3 Natives**: Crypto travelers, DAO contributors
+- **Privacy Advocates**: Avoid data harvesting
+- **Digital Nomads**: Pay globally in stablecoins
+- **Global South Hosts**: Earn USD/EUR income
+- **Event Goers**: ETHGlobal, hackathons, conferences
 
 ---
 
@@ -144,17 +110,17 @@ Visit [http://localhost:3000](http://localhost:3000)
 
 ## 📄 License
 
-MIT License — because travel freedom starts with open code.
+MIT — because travel freedom starts with open code.
 
 ---
 
-## 🙏 Built With Support From
+## 🙏 Built With
 
-- [Celo](https://celo.org) – Mobile-first, carbon-negative blockchain
-- [Safe Global](https://safe.global) – Battle-tested escrow infrastructure
-- [ThirdWeb](https://thirdweb.com) – Web3 developer tools
-- [Self Protocol](https://selfprotocol.com) – Flexible identity layer
-- [zkP Science](https://zkp.science/) – Zero-knowledge research
+- [Celo](https://celo.org) – Carbon-negative L2
+- [Safe Global](https://safe.global) – Secure escrow
+- [ThirdWeb](https://thirdweb.com) – Web3 tools
+- [Self Protocol](https://selfprotocol.com) – Identity layer
+- [zkP Science](https://zkp.science/) – ZK research
 
 ---
 
