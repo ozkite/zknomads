@@ -30,12 +30,11 @@ export async function POST(req: Request) {
     );
 
     if (result.isValidDetails.isValid) {
-      return NextResponse.json({ success: true, credentialSubject: result.discloseOutput });
+      return NextResponse.json({ success: true });
     } else {
-      return NextResponse.json({ success: false, error: "Verification failed", details: result.isValidDetails }, { status: 400 });
+      return NextResponse.json({ success: false, error: "Verification failed" }, { status: 400 });
     }
   } catch (error) {
-    console.error("Backend verification error:", error);
     return NextResponse.json({ success: false, error: "Server error" }, { status: 500 });
   }
 }
